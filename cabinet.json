@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-brass-orchard-5f151c6f",
+  "title": "Brass Orchard",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-brass-orchard-5f151c6f-a.gbc",
+      "sha256": "5f151c6fc19e70220671f9b6b8649a752e2b875aab51dd94c758ac1a6ad743e8",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Action adventure"
+  ],
+  "description": "Lure tin beetles under the boar’s tusks. Wait for LOCK, slip sideways and turn to reap the whole exposed swarm.",
+  "controls": [
+    "D-pad walks and faces the sickle.",
+    "A leaves town, cuts, retries or rings the bell.",
+    "Step across the lane at LOCK. Face the pale rings and tap A.",
+    "Walk to marked edges after a clear. Find the red fruit."
+  ],
+  "instructions": "Recover the Bell Nun’s stolen bell. Go north through the orchard, east to the Iron King, then bring it home.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/brass-orchard",
+  "tags": [
+    "Game jam"
+  ],
+  "cover": "cabinet/cover.png"
+}
